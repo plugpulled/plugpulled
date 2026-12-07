@@ -4,7 +4,7 @@
 <a href="https://plugpulled.com">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/hero-narrow.svg">
-  <img src="assets/hero.svg" width="100%" alt="Hanif Roshan, Technical Lead - Frontend (Full Stack). 17+ years of building web and mobile products.">
+  <img src="assets/hero.svg" width="100%" alt="Hanif Roshan, Technical Lead - Frontend (Full Stack). Building web and mobile products.">
 </picture>
 </a>
 
